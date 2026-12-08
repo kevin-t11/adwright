@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "email-templates",
+  "owner": "angrybeagles",
+  "repo": "weather-dashboard",
+  "path": ".claude/skills/email-templates",
+  "branch": "main",
+  "sha": "ec19a1095e1cf2910a4c0980f40760250a89062d",
+  "source": "manual"
+}
