@@ -26,10 +26,10 @@ function BrandCard({ brand }: { brand: Brand }) {
           <img
             src={brand.logo_url}
             alt=""
-            className="size-10 rounded-lg bg-surface object-contain p-1 shadow-raised"
+            className="size-10 rounded-chip bg-surface object-contain p-1 shadow-raised"
           />
         ) : (
-          <span className="flex size-10 items-center justify-center rounded-lg bg-surface text-sm font-medium shadow-raised">
+          <span className="flex size-10 items-center justify-center rounded-chip bg-surface text-sm font-medium shadow-raised">
             {brand.name[0]}
           </span>
         )}
@@ -67,7 +67,7 @@ function BrandCard({ brand }: { brand: Brand }) {
       <div className="flex flex-wrap items-center gap-2">
         {brand.colors.map((c) => (
           <Pill key={c}>
-            <span className="size-2.5 rounded-sm" style={{ background: c }} />
+            <span className="size-2.5 rounded-tiny" style={{ background: c }} />
             {c}
           </Pill>
         ))}
@@ -113,9 +113,9 @@ export default function BrandsPage() {
       {isLoading ? (
         <div className="grid gap-2 md:grid-cols-2">
           {[0, 1].map((i) => (
-            <div key={i} className="flex flex-col gap-3 rounded-2xl bg-card p-5 shadow-card">
+            <div key={i} className="flex flex-col gap-3 rounded-card bg-card p-5 shadow-card">
               <div className="flex items-center gap-3">
-                <Skeleton className="size-9 rounded-lg" />
+                <Skeleton className="size-9 rounded-chip" />
                 <div className="flex-1 space-y-1.5">
                   <Skeleton className="h-3.5 w-32" />
                   <Skeleton className="h-3 w-44" />
@@ -123,7 +123,7 @@ export default function BrandsPage() {
               </div>
               <div className="flex gap-1.5">
                 {[0, 1, 2, 3].map((j) => (
-                  <Skeleton key={j} className="size-6 rounded-md" />
+                  <Skeleton key={j} className="size-6 rounded-chip" />
                 ))}
               </div>
               <Skeleton className="h-3 w-3/4" />

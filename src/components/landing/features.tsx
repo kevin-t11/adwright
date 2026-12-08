@@ -6,7 +6,7 @@ import { BentoCard } from "@/components/bento/bento-card";
 function BrandVisual() {
   return (
     <div className="flex h-full flex-col items-center justify-center gap-3 pb-24">
-      <div className="flex h-10 w-64 items-center gap-2.5 rounded-lg bg-inset px-3 font-mono text-xs text-muted-foreground shadow-inset card-active:glow-ring">
+      <div className="flex h-10 w-64 items-center gap-2.5 rounded-chip bg-inset px-3 font-mono text-xs text-muted-foreground shadow-inset card-active:glow-ring">
         <Globe className="size-3.5" />
         sunbeamcoffee.com
       </div>
@@ -14,14 +14,14 @@ function BrandVisual() {
         {["#C2410C", "#FDE68A", "#1C1917"].map((c) => (
           <span
             key={c}
-            className="flex h-7 items-center gap-1.5 rounded-md bg-surface px-2 font-mono text-[11px] text-muted-foreground shadow-raised transition-transform duration-500 card-active:-translate-y-0.5"
+            className="flex h-7 items-center gap-1.5 rounded-chip bg-surface px-2 font-mono text-[11px] text-muted-foreground shadow-raised transition-transform duration-500 card-active:-translate-y-0.5"
           >
-            <span className="size-2.5 rounded-sm" style={{ background: c }} />
+            <span className="size-2.5 rounded-tiny" style={{ background: c }} />
             {c}
           </span>
         ))}
       </div>
-      <span className="flex h-7 items-center gap-1.5 rounded-md bg-surface px-2.5 font-mono text-[11px] text-muted-foreground shadow-raised card-active:text-glow-foreground">
+      <span className="flex h-7 items-center gap-1.5 rounded-chip bg-surface px-2.5 font-mono text-[11px] text-muted-foreground shadow-raised card-active:text-glow-foreground">
         <Check className="size-3" /> Tone: warm, neighbourly
       </span>
     </div>
@@ -31,13 +31,13 @@ function BrandVisual() {
 function GraphicVisual() {
   return (
     <div className="flex h-full items-start justify-center pt-10">
-      <div className="flex w-56 flex-col gap-2 rounded-xl bg-surface p-4 shadow-raised transition-transform duration-500 card-active:scale-[1.03]">
+      <div className="flex w-56 flex-col gap-2 rounded-control bg-surface p-4 shadow-raised transition-transform duration-500 card-active:scale-[1.03]">
         <span className="font-mono text-[10px] tracking-[0.08em] text-muted-foreground uppercase">
           Weekend only
         </span>
         <span className="text-3xl font-semibold tracking-tight text-foreground">20% off</span>
         <span className="text-xs text-muted-foreground">Every bag of beans, Sat–Sun</span>
-        <span className="mt-1 h-7 w-24 rounded-md bg-glow/20 text-center font-mono text-[11px] leading-7 text-glow-foreground">
+        <span className="mt-1 h-7 w-24 rounded-chip bg-glow/20 text-center font-mono text-[11px] leading-7 text-glow-foreground">
           Order now
         </span>
       </div>
@@ -56,7 +56,7 @@ function CopyVisual() {
       {lines.map((l, i) => (
         <div
           key={l}
-          className="flex h-9 w-72 items-center justify-between gap-2 rounded-lg bg-surface px-3 text-xs text-foreground shadow-raised transition-all duration-500 card-active:translate-x-1"
+          className="flex h-9 w-72 items-center justify-between gap-2 rounded-chip bg-surface px-3 text-xs text-foreground shadow-raised transition-all duration-500 card-active:translate-x-1"
           style={{ transitionDelay: `${i * 80}ms` }}
         >
           <span className="truncate">{l}</span>
@@ -72,7 +72,7 @@ function CopyVisual() {
 function ImageVisual() {
   return (
     <div className="flex h-full items-start justify-center pt-10">
-      <div className="relative size-40 overflow-hidden rounded-xl bg-inset shadow-inset">
+      <div className="relative size-40 overflow-hidden rounded-control bg-inset shadow-inset">
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_30%,color-mix(in_oklab,var(--glow)_35%,transparent),transparent_60%)] opacity-40 transition-opacity duration-700 card-active:opacity-100" />
         <ImageIcon
           className="absolute top-1/2 left-1/2 size-8 -translate-1/2 text-muted-foreground/50 card-active:text-glow card-active:glow-drop"
@@ -104,7 +104,7 @@ function McpVisual() {
       {["Claude", "ChatGPT", "Cursor"].map((c) => (
         <div
           key={c}
-          className="flex h-8 w-64 items-center gap-2 rounded-lg bg-surface px-3 text-muted-foreground shadow-raised"
+          className="flex h-8 w-64 items-center gap-2 rounded-chip bg-surface px-3 text-muted-foreground shadow-raised"
         >
           <span className="size-1.5 rounded-full bg-muted-foreground/40 card-active:bg-glow card-active:shadow-[0_0_8px_var(--glow)]" />
           {c}

@@ -53,11 +53,11 @@ export default function LibraryPage() {
         {assets.isLoading ? (
           <div className="grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
             {[0, 1, 2].map((i) => (
-              <div key={i} className="overflow-hidden rounded-2xl bg-card shadow-card">
+              <div key={i} className="overflow-hidden rounded-card bg-card shadow-card">
                 <Skeleton className="aspect-square w-full rounded-none" />
                 <div className="flex items-center justify-between p-3">
                   <Skeleton className="h-3 w-24" />
-                  <Skeleton className="h-6 w-16 rounded-lg" />
+                  <Skeleton className="h-6 w-16 rounded-chip" />
                 </div>
               </div>
             ))}
@@ -105,7 +105,7 @@ export default function LibraryPage() {
         {uploads.isLoading ? (
           <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-5">
             {[0, 1, 2, 3, 4].map((i) => (
-              <Skeleton key={i} className="aspect-square rounded-xl" />
+              <Skeleton key={i} className="aspect-square rounded-control" />
             ))}
           </div>
         ) : !uploads.data?.data.length ? (
@@ -117,7 +117,10 @@ export default function LibraryPage() {
         ) : (
           <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-5">
             {uploads.data.data.map((u) => (
-              <figure key={u.id} className="overflow-hidden rounded-xl bg-surface shadow-raised">
+              <figure
+                key={u.id}
+                className="overflow-hidden rounded-control bg-surface shadow-raised"
+              >
                 {u.type === "image" ? (
                   // eslint-disable-next-line @next/next/no-img-element
                   <img

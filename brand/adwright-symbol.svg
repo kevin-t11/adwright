@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="t"><title id="t">Adwright</title><g fill="none" stroke="#22222A" stroke-width="17"><path d="M128 28 V118 M128 118 L64 54 M128 118 L192 54"/></g>
+<rect x="32" y="115" width="192" height="18" fill="#22222A"/>
+<path d="M50 160 L89 211 L128 160 L167 211 L206 160" fill="none" stroke="#22222A" stroke-width="11" stroke-linejoin="round"/>
+<g fill="#22222A"><circle cx="50" cy="160" r="18"/><circle cx="128" cy="160" r="18"/><circle cx="206" cy="160" r="18"/><circle cx="89" cy="211" r="18"/><circle cx="167" cy="211" r="18"/></g></svg>

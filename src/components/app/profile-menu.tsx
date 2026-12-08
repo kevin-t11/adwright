@@ -54,7 +54,7 @@ export function ProfileMenu({ collapsed }: { collapsed: boolean }) {
 
   if (!isLoaded)
     return (
-      <div className="flex items-center gap-2.5 rounded-2xl bg-card p-2 shadow-card">
+      <div className="flex items-center gap-2.5 rounded-card bg-card p-2 shadow-card">
         <Skeleton className="size-8 rounded-full" />
         {!collapsed && (
           <div className="flex-1 space-y-1.5">
@@ -66,14 +66,14 @@ export function ProfileMenu({ collapsed }: { collapsed: boolean }) {
     );
 
   const item =
-    "flex h-10 items-center gap-2.5 rounded-xl px-3 text-sm font-medium text-muted-foreground transition-colors hover:bg-muted hover:text-foreground";
+    "flex h-10 items-center gap-2.5 rounded-control px-3 text-sm font-medium text-muted-foreground transition-colors hover:bg-muted hover:text-foreground";
 
   return (
     <Popover.Root>
       <Popover.Trigger
         aria-label="Account menu"
         className={cn(
-          "flex w-full items-center gap-2.5 rounded-2xl bg-card p-2 text-left shadow-card transition-shadow outline-none hover:shadow-raised focus-visible:ring-2 focus-visible:ring-ring/40 data-[popup-open]:shadow-raised",
+          "flex w-full items-center gap-2.5 rounded-card bg-card p-2 text-left shadow-card transition-shadow outline-none hover:shadow-raised focus-visible:ring-2 focus-visible:ring-ring/40 data-[popup-open]:shadow-raised",
           collapsed && "justify-center p-1",
         )}
       >
@@ -90,7 +90,7 @@ export function ProfileMenu({ collapsed }: { collapsed: boolean }) {
       </Popover.Trigger>
       <Popover.Portal>
         <Popover.Positioner side="top" align="start" sideOffset={8} className="z-50">
-          <Popover.Popup className="flex w-(--anchor-width) min-w-52 origin-(--transform-origin) flex-col rounded-2xl bg-popover p-1.5 shadow-raised transition-[opacity,scale] duration-150 outline-none data-[ending-style]:scale-95 data-[ending-style]:opacity-0 data-[starting-style]:scale-95 data-[starting-style]:opacity-0">
+          <Popover.Popup className="flex w-(--anchor-width) min-w-52 origin-(--transform-origin) flex-col rounded-card bg-popover p-1.5 shadow-raised transition-[opacity,scale] duration-150 outline-none data-[ending-style]:scale-95 data-[ending-style]:opacity-0 data-[starting-style]:scale-95 data-[starting-style]:opacity-0">
             <button type="button" onClick={() => openUserProfile()} className={item}>
               <Settings className="size-[18px] text-soft-foreground" /> Settings
             </button>

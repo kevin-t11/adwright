@@ -41,27 +41,21 @@ export function AppShell({ children }: { children: ReactNode }) {
               type="button"
               onClick={() => setCollapsed(false)}
               aria-label="Open sidebar"
-              className="group/logo relative mx-auto flex size-9 items-center justify-center rounded-xl transition-colors hover:bg-card hover:shadow-card"
+              className="group/logo relative mx-auto flex size-9 items-center justify-center rounded-control transition-colors hover:bg-card hover:shadow-card"
             >
               <Image
-                src="/logo.png"
+                src="/logo.svg"
                 alt=""
-                width={24}
-                height={24}
-                className="size-6 rounded-[6px] transition-opacity group-hover/logo:opacity-0"
+                width={20}
+                height={20}
+                className="size-5 transition-opacity group-hover/logo:opacity-0"
               />
               <SidebarOpen className="absolute size-[18px] text-foreground opacity-0 transition-opacity group-hover/logo:opacity-100" />
             </button>
           ) : (
             <>
               <Link href="/" className="flex items-center gap-2 px-1.5">
-                <Image
-                  src="/logo.png"
-                  alt=""
-                  width={24}
-                  height={24}
-                  className="size-6 rounded-[6px]"
-                />
+                <Image src="/logo.svg" alt="" width={20} height={20} className="size-5" />
                 <span className="font-heading text-[15px] font-bold tracking-[-0.3px]">
                   Adwright
                 </span>
@@ -70,7 +64,7 @@ export function AppShell({ children }: { children: ReactNode }) {
                 type="button"
                 onClick={() => setCollapsed(true)}
                 aria-label="Close sidebar"
-                className="flex size-9 items-center justify-center rounded-xl bg-card text-soft-foreground shadow-card transition-colors hover:text-foreground"
+                className="flex size-9 items-center justify-center rounded-control bg-card text-soft-foreground shadow-card transition-colors hover:text-foreground"
               >
                 <SidebarClose className="size-[18px]" />
               </button>
@@ -78,7 +72,7 @@ export function AppShell({ children }: { children: ReactNode }) {
           )}
         </div>
 
-        <nav className="flex flex-1 flex-col gap-1 overflow-y-auto px-3 py-4">
+        <nav className="flex flex-1 flex-col gap-1.5 overflow-y-auto px-3 py-3">
           {nav.map(({ href, label, Icon }) => {
             const active = href === "/app" ? pathname === "/app" : pathname.startsWith(href);
             return (
@@ -89,14 +83,14 @@ export function AppShell({ children }: { children: ReactNode }) {
                 title={collapsed ? label : undefined}
                 aria-current={active ? "page" : undefined}
                 className={cn(
-                  "flex h-10 items-center gap-2.5 rounded-xl px-3 text-sm font-medium whitespace-nowrap text-foreground transition-colors hover:bg-boulder-100",
+                  "flex h-8 items-center gap-2 rounded-control px-2.5 text-sm font-medium whitespace-nowrap text-foreground transition-colors hover:bg-boulder-100",
                   collapsed && "justify-center px-0",
                   active && "bg-card shadow-card hover:bg-card",
                 )}
               >
                 <Icon
                   className={cn(
-                    "size-[18px] shrink-0",
+                    "size-4 shrink-0",
                     active ? "text-primary" : "text-soft-foreground",
                   )}
                 />
@@ -108,7 +102,7 @@ export function AppShell({ children }: { children: ReactNode }) {
 
         <div className="flex shrink-0 flex-col gap-2 border-t border-sidebar-border p-3">
           {!collapsed && (
-            <div className="rounded-2xl bg-card shadow-card">
+            <div className="rounded-card bg-card shadow-card">
               <CreditsMeter />
             </div>
           )}

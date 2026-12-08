@@ -64,7 +64,7 @@ function ToolPartView({ part }: { part: ToolPart }) {
   const output = part.output as { url?: string; error?: string } | undefined;
   return (
     <div className="flex flex-col gap-2">
-      <span className="inline-flex h-7 items-center gap-2 self-start rounded-lg bg-surface px-2.5 font-mono text-[11px] text-muted-foreground shadow-raised">
+      <span className="inline-flex h-7 items-center gap-2 self-start rounded-chip bg-surface px-2.5 font-mono text-[11px] text-muted-foreground shadow-raised">
         {done ? (
           <Check className="size-3.5 text-glow" />
         ) : (
@@ -91,7 +91,7 @@ function ToolPartView({ part }: { part: ToolPart }) {
 function Message({ message }: { message: UIMessage }) {
   if (message.role === "user")
     return (
-      <div className="max-w-[85%] self-end rounded-2xl bg-surface px-4 py-2.5 text-sm leading-6 whitespace-pre-wrap text-foreground shadow-raised">
+      <div className="max-w-[85%] self-end rounded-card bg-surface px-4 py-2.5 text-sm leading-6 whitespace-pre-wrap text-foreground shadow-raised">
         {message.parts.map((p, i) => (p.type === "text" ? <span key={i}>{p.text}</span> : null))}
       </div>
     );
@@ -151,7 +151,7 @@ export function Chat() {
                   key={s}
                   type="button"
                   onClick={() => send(s)}
-                  className="rounded-xl bg-card p-4 text-left text-[13px] leading-5 text-muted-foreground shadow-card transition-colors hover:text-foreground"
+                  className="rounded-control bg-card p-4 text-left text-[13px] leading-5 text-muted-foreground shadow-card transition-colors hover:text-foreground"
                 >
                   {s}
                 </button>
@@ -172,7 +172,7 @@ export function Chat() {
         }}
         className="sticky bottom-0 bg-background pb-4"
       >
-        <div className="flex items-end gap-2 rounded-2xl bg-card p-2 shadow-card">
+        <div className="flex items-end gap-2 rounded-card bg-card p-2 shadow-card">
           <textarea
             value={input}
             onChange={(e) => setInput(e.target.value)}

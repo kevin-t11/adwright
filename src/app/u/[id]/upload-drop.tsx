@@ -52,11 +52,11 @@ export function UploadDrop({ linkId }: { linkId: string }) {
           send(Array.from(e.dataTransfer.files));
         }}
         className={cn(
-          "flex cursor-pointer flex-col items-center gap-3 rounded-2xl bg-inset px-6 py-12 text-center shadow-inset transition-shadow",
+          "flex cursor-pointer flex-col items-center gap-3 rounded-card bg-inset px-6 py-12 text-center shadow-inset transition-shadow",
           over && "glow-ring",
         )}
       >
-        <span className="flex size-10 items-center justify-center rounded-full bg-surface shadow-raised">
+        <span className="flex size-10 items-center justify-center rounded-control bg-surface shadow-raised">
           <Upload className="size-4 text-muted-foreground" />
         </span>
         <span className="text-sm text-foreground">Drop files or tap to choose</span>
@@ -72,7 +72,7 @@ export function UploadDrop({ linkId }: { linkId: string }) {
         {items.map((it, i) => (
           <li
             key={i}
-            className="flex h-10 items-center gap-2.5 rounded-lg bg-surface px-3.5 font-mono text-xs text-muted-foreground shadow-raised"
+            className="flex h-10 items-center gap-2.5 rounded-chip bg-surface px-3.5 font-mono text-xs text-muted-foreground shadow-raised"
           >
             {it.state === "uploading" && <Loader className="size-3.5 motion-safe:animate-spin" />}
             {it.state === "done" && <Check className="size-3.5 text-glow" />}

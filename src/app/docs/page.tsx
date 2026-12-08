@@ -14,7 +14,7 @@ function Section({ id, title, children }: { id: string; title: string; children:
 
 function Code({ children }: { children: string }) {
   return (
-    <pre className="overflow-x-auto rounded-xl bg-inset p-4 font-mono text-xs leading-5 text-foreground shadow-inset">
+    <pre className="overflow-x-auto rounded-control bg-inset p-4 font-mono text-xs leading-5 text-foreground shadow-inset">
       {children}
     </pre>
   );
@@ -89,7 +89,7 @@ export default function DocsPage() {
             {tools.map((t) => (
               <span
                 key={t}
-                className="rounded-md bg-surface px-2 py-0.5 font-mono text-[11px] text-foreground shadow-raised"
+                className="rounded-chip bg-surface px-2 py-0.5 font-mono text-[11px] text-foreground shadow-raised"
               >
                 {t}
               </span>
@@ -117,7 +117,7 @@ export default function DocsPage() {
             </a>
             .
           </p>
-          <div className="overflow-x-auto rounded-xl bg-card shadow-card">
+          <div className="overflow-x-auto rounded-control bg-card shadow-card">
             <table className="w-full text-left text-xs">
               <tbody>
                 {endpoints.map(([m, p, d]) => (

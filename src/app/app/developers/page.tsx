@@ -14,7 +14,7 @@ import type { ApiKey, List } from "@/lib/types";
 function CodeBlock({ code }: { code: string }) {
   const [copied, setCopied] = useState(false);
   return (
-    <div className="relative mt-4 rounded-xl bg-inset shadow-inset">
+    <div className="relative mt-4 rounded-control bg-inset shadow-inset">
       <pre className="overflow-x-auto p-4 font-mono text-xs leading-5 text-foreground">{code}</pre>
       <Button
         variant="ghost"
@@ -78,7 +78,7 @@ export default function DevelopersPage() {
           </Button>
         </form>
         {created && (
-          <div className="mt-4 rounded-xl p-3 glow-ring">
+          <div className="mt-4 rounded-control p-3 glow-ring">
             <p className="text-xs text-glow-foreground">
               Copy it now — it won&apos;t be shown again.
             </p>
@@ -90,7 +90,7 @@ export default function DevelopersPage() {
             {[0, 1].map((i) => (
               <div key={i} className="flex items-center gap-3 py-1">
                 <Skeleton className="h-3.5 flex-1" />
-                <Skeleton className="h-5 w-20 rounded-md" />
+                <Skeleton className="h-5 w-20 rounded-chip" />
                 <Skeleton className="h-3 w-16" />
               </div>
             ))}

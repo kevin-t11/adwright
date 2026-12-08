@@ -15,7 +15,7 @@ export default function Home() {
     <div className="flex min-h-dvh flex-col">
       <Nav />
       <section className="mx-auto flex w-full max-w-3xl flex-col items-center px-4 pt-20 text-center sm:px-6 md:pt-28">
-        <span className="flex h-7 items-center gap-2 rounded-full bg-surface px-3 font-mono text-[11px] text-muted-foreground shadow-raised">
+        <span className="flex h-7 items-center gap-2 rounded-chip bg-surface px-3 font-mono text-[11px] text-muted-foreground shadow-raised">
           <span className="size-1.5 rounded-full bg-glow shadow-[0_0_8px_var(--glow)]" />
           MCP server and REST API included
         </span>
@@ -39,7 +39,7 @@ export default function Home() {
       <Features />
 
       <section className="mx-auto grid w-full max-w-[1248px] gap-2 px-4 pt-24 sm:px-6 md:pt-32 lg:grid-cols-2">
-        <div className="rounded-2xl bg-card p-6 shadow-card">
+        <div className="rounded-card bg-card p-6 shadow-card">
           <h3 className="font-heading text-[15px] font-bold text-foreground">
             Pay for what you make
           </h3>
@@ -58,14 +58,14 @@ export default function Home() {
             ))}
           </dl>
         </div>
-        <div className="rounded-2xl bg-card p-6 shadow-card">
+        <div className="rounded-card bg-card p-6 shadow-card">
           <h3 className="font-heading text-[15px] font-bold text-foreground">
             Built for developers
           </h3>
           <p className="mt-2 text-[13.5px] leading-5 text-muted-foreground">
             One call in, one file out. Webhooks tell you when it&apos;s ready.
           </p>
-          <pre className="mt-6 overflow-x-auto rounded-xl bg-inset p-4 font-mono text-xs leading-5 text-foreground shadow-inset">{`curl -X POST /api/v1/assets?wait=true \\
+          <pre className="mt-6 overflow-x-auto rounded-control bg-inset p-4 font-mono text-xs leading-5 text-foreground shadow-inset">{`curl -X POST /api/v1/assets?wait=true \\
   -H "Authorization: Bearer aw_live_..." \\
   -d '{ "type": "graphic",
         "prompt": "Grand opening. Free coffee Saturday.",

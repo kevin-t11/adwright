@@ -33,7 +33,7 @@ function CopyValue({ value }: { value: unknown }) {
       return (
         <div className="flex flex-wrap gap-1.5">
           {value.map((v, i) => (
-            <span key={i} className="rounded-md bg-inset px-2 py-1 shadow-inset">
+            <span key={i} className="rounded-chip bg-inset px-2 py-1 shadow-inset">
               {v as string}
             </span>
           ))}
@@ -42,7 +42,7 @@ function CopyValue({ value }: { value: unknown }) {
     return (
       <div className="flex flex-col gap-2">
         {value.map((v, i) => (
-          <div key={i} className="rounded-lg bg-inset p-3 shadow-inset">
+          <div key={i} className="rounded-chip bg-inset p-3 shadow-inset">
             <CopyValue value={v} />
           </div>
         ))}
@@ -68,7 +68,7 @@ function CopyValue({ value }: { value: unknown }) {
 export function AssetView({ asset, className }: { asset: Asset; className?: string }) {
   const out = asset.output;
   return (
-    <figure className={cn("overflow-hidden rounded-xl bg-surface shadow-raised", className)}>
+    <figure className={cn("overflow-hidden rounded-control bg-surface shadow-raised", className)}>
       {asset.status === "generating" && !out && (
         <div className="relative flex aspect-square max-h-72 w-full items-center justify-center">
           <Skeleton className="absolute inset-0 rounded-none" />
